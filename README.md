@@ -2,9 +2,9 @@
 
 Site d'un hôtel de luxe imaginaire à Santorin : on découvre le lieu en vidéo, puis les suites, le spa et la réservation, au fil du défilement. **Maquette de démonstration**, l'établissement n'existe pas.
 
-![Aperçu animé du site : la côte de Santorin vue du ciel, une table face à la mer, puis la liste des suites](media/apercu.gif)
+https://github.com/user-attachments/assets/fd4e3585-5971-4618-a3a3-a3e7b0e71e55
 
-**[Télécharger la visite complète en vidéo](https://github.com/Lilduck6/arrea-house/raw/main/media/visite.mp4)** (49 secondes, avec musique, 3 Mo)
+Visite complète : 49 secondes, avec musique.
 
 ## Ce que montre la vidéo
 
